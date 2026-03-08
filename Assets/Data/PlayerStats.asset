@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec026fda398bcf468e6599e2fdf62f4, type: 3}
+  m_Name: PlayerStats
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStatsSO
+  moveSpeed: 5
+  jumpHeight: 3
+  gravity: -20
+  pushForce: 10
+  attackDamage: 25
+  comboWindow: 0.5
+  swingDuration: 0.35
+  comboBonusSpeed: 1.5
+  comboSpeedBoostDuration: 2
+  attackRadius: 1.5
+  attackKnockback: 8
+  comboKnockbackMultiplier: 2
+  maxHealth: 100
